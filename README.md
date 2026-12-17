@@ -21,5 +21,10 @@ flowchart LR
 4. Restored from the copy and verified the test file
 
 ## Results
-- Restore time: [your measured minutes]
-- Problems faced and fixes: [your notes]
+- On-demand backup of Amazon EFS completed successfully.
+- Daily backup plan created and EFS file system assigned.
+
+## Next steps
+- Confirm the first scheduled backup runs.
+- Restore from a recovery point, verify the files and record the time taken.
+- Automate restore checks with AWS Backup restore testing.
